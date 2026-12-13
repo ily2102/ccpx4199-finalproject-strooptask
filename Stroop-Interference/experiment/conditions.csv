@@ -1,0 +1,11 @@
+word,ink_color,condition
+RED,red,congruent
+RED,red,congruent
+RED,red,congruent
+GREEN,green,congruent
+GREEN,green,congruent
+RED,green,incongruent
+RED,green,incongruent
+RED,green,incongruent
+GREEN,red,incongruent
+GREEN,red,incongruent

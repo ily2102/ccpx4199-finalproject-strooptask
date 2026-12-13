@@ -1,0 +1,15 @@
+participant_id,session,trial_index,block,condition,word,ink_color,response_key,correct,rt_s,missed
+jack,001,1,practice,incongruent,RED,green,j,1,0.9305609100265428,0
+jack,001,2,practice,congruent,GREEN,green,j,1,0.8258587220334448,0
+jack,001,3,practice,congruent,GREEN,green,j,1,0.3691680899937637,0
+jack,001,4,practice,congruent,RED,red,f,1,0.4901899129617959,0
+jack,001,5,main,incongruent,RED,green,j,1,0.8505024749902077,0
+jack,001,6,main,congruent,GREEN,green,j,1,0.9466793299652636,0
+jack,001,7,main,congruent,GREEN,green,j,1,0.5054676940198988,0
+jack,001,8,main,congruent,RED,red,f,1,0.4401354680303484,0
+jack,001,9,main,incongruent,GREEN,red,j,0,0.5690213880152442,0
+jack,001,10,main,incongruent,GREEN,red,j,0,0.6142028429894708,0
+jack,001,11,main,congruent,RED,red,f,1,0.621656856033951,0
+jack,001,12,main,congruent,RED,red,f,1,0.6380320119787939,0
+jack,001,13,main,incongruent,RED,green,j,1,1.3368383389897645,0
+jack,001,14,main,incongruent,RED,green,j,1,0.7265371339744888,0

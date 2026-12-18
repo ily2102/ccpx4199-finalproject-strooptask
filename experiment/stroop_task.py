@@ -101,7 +101,7 @@ conditions["correct_key"] = conditions["ink_color"].apply(
 )
 conditions = conditions.sample(frac=1).reset_index(drop=True)
 practice = conditions.iloc[:PRACTICE_TRIALS]
-main_trials = conditions.iloc[:MAIN_TRIALS]
+main_trials = conditions.iloc[PRACTICE_TRIALS:PRACTICE_TRIALS + MAIN_TRIALS]
 
 fixation = TextStim(win, "+", height=0.08, color="white")
 feedback = TextStim(win, height=0.06, color="white")

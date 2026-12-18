@@ -1,14 +1,14 @@
 # Color-Word Stroop Task
 
-This is a short PsychoPy task about the Stroop effect. Participants name the ink color of the words RED and GREEN. The task saves trial data as a CSV file, and the analysis script makes a summary table and two figures.
+This is a short PsychoPy task about the Stroop effect. Participants are instructed to identify the ink color as quickly and accurately as possible while ignoring the meaning of the word. The experiment includes two conditions: congruent and incongruent trials. During congruent trials, the meaning of the word matches the ink color (e.g., the word "RED" displayed in red ink). During incongruent trials, the meaning of the word conflicts with the ink color (e.g., the word "RED" displayed in green ink). Participants respond using designated keyboard keys corresponding to each ink color. The task begins with a practice block in which participants receive feedback about their accuracy, followed by the main experimental block. Participants name the ink color of the words RED and GREEN. The task saves trial data as a CSV file, and the analysis script makes a summary table and two figures.
 
 ## Background
 
-In the Stroop task, people are often slower to name a word's ink color when the word itself names a different color. Stroop used this task to study interference in 1935. MacLeod later reviewed the research on the effect (Stroop, 1935; MacLeod, 1991).
+In the Stroop task, people are often slower to name a word's ink color when the word itself names a different color. It occurs when an individual experiences difficulty identifying the ink color of a word because the meaning of the word conflicts with the color in which it is presented. Stroop used this task to study interference in 1935. MacLeod later reviewed the research on the effect (Stroop, 1935; MacLeod, 1991).
 
 ## Hypothesis
 
-Correct responses will be slower when the word and ink color do not match than when they match.
+Participants will demonstrate slower reaction times and lower accuracy on incongruent trials compared to congruent trials because incongruent stimuli require greater inhibitory control to suppress the automatic tendency to read the presented word.
 
 ## Task design
 
